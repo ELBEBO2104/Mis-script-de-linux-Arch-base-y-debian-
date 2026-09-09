@@ -1,0 +1,10 @@
+echo -e "${YELLOW}[!] AVISO: Estás a punto de restaurar TODAS las protecciones de Omarchy.${RESET}"
+echo -e "${YELLOW}    Esto cerrará el cortafuegos y bloqueará la red de tus máquinas virtuales.${RESET}"
+echo ""
+read -p "¿Confirmas el bloqueo del sistema? (s/n): " confirmacion
+
+if [[ "$confirmacion" != "s" && "$confirmacion" != "S" && "$confirmacion" != "y" && "$confirmacion" != "Y" ]]; then
+    echo -e "${CYAN}[*] Operación cancelada. El sistema sigue expuesto.${RESET}"
+    exit 1
+fi
+
