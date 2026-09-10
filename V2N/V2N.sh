@@ -58,3 +58,9 @@ else
     echo -e "${BLUE}[*] Advertencia: Hubo un problema al reiniciar libvirtd. Revisa los logs.${RESET}"
 fi
 
+#1)New features found 10/9/2026
+
+#Presionar ebter para cerrar
+
+read -p "Presiona Enter para salir..."
+
